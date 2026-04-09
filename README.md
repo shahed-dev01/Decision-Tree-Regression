@@ -36,7 +36,7 @@ The baseline Decision Tree model achieved the following metrics on the testing s
 * **R-squared ($R^2$) Score:** `0.7345` (The model explains ~73.4% of the variance in insurance charges).
 * **Mean Absolute Error (MAE):** `$3346.80` (On average, the model's predictions are off by roughly $3,346).
 
-## How to Run:
+## How to Run:->
 1. Clone this repository:
    ```bash
    git clone [https://github.com/shahed-dev01/Decision-Tree-Regression.git](https://github.com/shahed-dev01/Decision-Tree-Regression.git)
